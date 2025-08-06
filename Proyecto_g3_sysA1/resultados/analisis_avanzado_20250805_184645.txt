@@ -1,0 +1,26 @@
+CALCULADORA G3 PRO - MODO AVANZADO
+Análisis generado el: Tue Aug  5 06:46:45 PM UTC 2025
+----------------------------------------
+IP ingresada        : 192.168.1.1
+Máscara             : 255.255.255.0
+Clase               : C
+Tipo de IP          : Privada
+Bits de red         : 24
+Bits de host        : 8
+Wildcard mask       : 0.0.0.255
+
+Dirección de red    : 192.168.1.0
+Broadcast           : 192.168.1.255
+Primer host válido  : 192.168.1.1
+Último host válido  : 192.168.1.254
+Hosts disponibles   : 
+
+IP en binario       : 11000000.10101000.00000001.00000001
+Máscara en binario  : 11111111.11111111.11111111.00000000
+
+CÓMO SE HIZO:
+- Red: IP AND Máscara (bit a bit)
+- Broadcast: Red OR Wildcard
+- Hosts: (2^bits_host) - 2
+- Tipo de IP según RFC1918
+- Clase según primer octeto

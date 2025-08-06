@@ -1,0 +1,21 @@
+CALCULADORA G3 PRO - MODO BÁSICO
+Exportado el: Tue Aug  5 02:46:00 AM UTC 2025
+---------------------------------------------
+IP ingresada       : 192.168.3.209
+Máscara ingresada  : 255.255.255.0
+
+📌 RESULTADOS
+Dirección de Red   : 192.168.3.0
+Dirección Broadcast: 192.168.3.255
+Primer Host válido : 192.168.3.1
+Último Host válido : 192.168.3.254
+Hosts disponibles  : 254
+
+📘 CÓMO SE HIZO EL CÁLCULO
+- Red: Se obtuvo aplicando operación AND bit a bit entre IP y máscara.
+- Broadcast: Se obtuvo aplicando operación OR entre IP de red y wildcard.
+- Hosts válidos: (2^bits_host) - 2 (se restan red y broadcast).
+- CIDR (si aplicó): fue convertido a máscara decimal.
+- Rango de hosts: desde Red+1 hasta Broadcast-1.
+
+Este archivo fue generado automáticamente por el sistema.

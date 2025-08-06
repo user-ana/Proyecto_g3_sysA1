@@ -1,0 +1,26 @@
+CALCULADORA G3 PRO - MODO AVANZADO
+Análisis generado el: Wed Aug  6 12:17:25 AM UTC 2025
+----------------------------------------
+IP ingresada        : 127.0.0.1
+Máscara             : 255.255.255.252
+Clase               : E (Experimental)
+Tipo de IP          : Pública
+Bits de red         : 30
+Bits de host        : 2
+Wildcard mask       : 0.0.0.3
+
+Dirección de red    : 127.0.0.0
+Broadcast           : 127.0.0.3
+Primer host válido  : 127.0.0.1
+Último host válido  : 127.0.0.2
+Hosts disponibles   : 2
+
+IP en binario       : 01111111.00000000.00000000.00000001
+Máscara en binario  : 11111111.11111111.11111111.11111100
+
+CÓMO SE HIZO:
+- Red: IP AND Máscara (bit a bit)
+- Broadcast: Red OR Wildcard
+- Hosts: (2^bits_host) - 2
+- Tipo de IP según RFC1918
+- Clase según primer octeto
